@@ -564,7 +564,7 @@ with tab5:
                 )
 
     st.divider()
-    st.markdown("### Caveats & Limitations")
+    st.markdown("### Limitations")
 
     st.markdown(
         """
