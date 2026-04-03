@@ -571,9 +571,9 @@ with tab5:
         | Limitation | Detail |
         |---|---|
         | **Small sample** | Only 12 earnings events over 3 years — statistical power is low. Tests fail to reject H₀ even for economically meaningful effects unless magnitude is very large. |
-        | **Non-stationarity** | NVDA's factor exposures, market beta, and volatility regime changed substantially (e.g. the AI/GPU boom from late 2022). Pre/post comparisons span structurally different regimes. |
+        | **Regime Shift** | NVDA's factor exposures, market beta, and volatility changed substantially (e.g. the AI/GPU boom from late 2022). Pre/post comparisons span structurally different regimes. |
         | **Factor model precision** | Idiosyncratic returns depend on loading quality. Lagged exposures introduce estimation error; the model may misattribute alpha as factor return or vice versa. |
-        | **Multiple testing** | Testing across multiple windows, return types, and periods inflates the probability of spurious findings without a correction (e.g. Bonferroni). |
+        | **Multiple testing** | Testing across multiple windows, return types, and periods inflates the probability of spurious findings — at least one result may appear significant purely by chance. |
         | **Event contamination** | Some pre-earnings moves may reflect guidance leaks or macro events, making a clean causal attribution difficult. |
         | **After-hours timing** | All earnings are released after close; the next-day return (Day 0) captures the initial reaction but not the full price discovery across subsequent days. |
         """
